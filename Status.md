@@ -433,19 +433,17 @@
 <tr><td>
 
 > [!IMPORTANT]
-> Only Windows PE boots.
+> Only 23H2 Windows Builds and Lower are able to Boot.
 
 | Feature              | Description  | State |
 |:---------------------|:-------------|:-----:|
-| Internal Storage     |              | ❌    |
-| Side Buttons         |              | ❌    |
+| Internal Storage     |              | ✅    |
+| Side Buttons         |              | ✅    |
 | Proximity Sensor     |              | ❌    |
 | Light Sensor         |              | ❌    |
 | Accelerometer Sensor |              | ❌    |
 | Compass Sensor       |              | ❌    | 
 | Gyroscope Sensor     |              | ❌    |
-| Fingerprint Sensor   |              | ❌    |
-| NFC Sensor           |              | ❌    |
 | Temperature Sensor   |              | ❌    |
 | Battery              |              | ❌    |
 | USB Host Mode        |              | ❌    |
@@ -453,8 +451,8 @@
 | USB Power Delivery   |              | ❌    |
 | Charging             |              | ❌    |
 | WLAN                 |              | ❌    |
-| CPU                  | Only 1 Core  | ⚠️    |
-| Touchscreen          |              | ❌    |
+| CPU                  |              | ✅    |
+| Touchscreen          |              | ✅    |
 | Bluetooth            |              | ❌    |
 | GPS                  |              | ❌    |
 | Speakers             |              | ❌    |
@@ -463,7 +461,6 @@
 | Camera               |              | ❌    |
 | Mobile Data          |              | ❌    |
 | Display              |              | ✅    | 
-| Vibration            |              | ❌    |
 
 </td></tr>
 </table>
@@ -494,7 +491,7 @@
 | Internal Storage   |             | ✅    |
 | Side Buttons       |             | ✅    |
 | USB Host Mode      |             | ❌    |
-| USB Device Mode    |             | ❌    |
+| USB Device Mode    |             | ✅    |
 | USB Power Delivery |             | ❌    |
 | SD Card            |             | ❌    |
 | Windows Boot       |             | ✅    |
@@ -5482,7 +5479,7 @@
 | Side Buttons       |                                          | ✅    |
 | USB Host Mode      |                                          | ❌    |
 | USB Device Mode    |                                          | ✅    |
-| USB Power Delivery |                                          | ❌    |
+| USB Power Delivery |                                          | ✅    |
 | Mass Storage       |                                          | ✅    |
 | SD Card            | Tries to Init non-existent eMMC instead? | ❌    |
 | Windows Boot       |                                          | ✅    |

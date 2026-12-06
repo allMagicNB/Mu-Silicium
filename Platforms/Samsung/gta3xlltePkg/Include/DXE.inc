@@ -28,6 +28,9 @@
 
   INF SamsungPkg/Drivers/ChipInfoDxe/ChipInfoDxe.inf
   INF SamsungPkg/Drivers/GpioDxe/GpioDxe.inf
+  INF SamsungPkg/Drivers/UsiDxe/UsiDxe.inf
+  INF SamsungPkg/Drivers/HsI2cDxe/HsI2cDxe.inf
+  INF SamsungPkg/Drivers/I2cDxe/I2cDxe.inf
   INF SamsungPkg/Drivers/SpeedyDxe/SpeedyDxe.inf
   INF SamsungPkg/Drivers/PmicDxe/PmicDxe.inf
   INF SamsungPkg/Drivers/MshcDxe/MshcDxe.inf
@@ -39,6 +42,7 @@
   INF SiliciumPkg/Drivers/KeypadDxe/KeypadDxe.inf
 
   INF SamsungPkg/Drivers/UsbfnDwc3Dxe/UsbfnDwc3Dxe.inf
+  INF SiliciumPkg/Drivers/UsbMsdDxe/UsbMsdDxe.inf
 
   INF SamsungPkg/Drivers/RngDxe/RngDxe.inf
 
